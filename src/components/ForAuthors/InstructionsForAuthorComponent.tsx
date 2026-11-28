@@ -82,7 +82,7 @@ const InstructionsForAuthorComponent = () => {
                         </div>
                         <div>
                             <h3 className="font-bold text-slate-900 border-b border-slate-100 pb-1 mb-2">Keywords</h3>
-                            <p>Authors should provide 4 to 6 keywords that accurately reflect the main topics and content of the manuscript. Keywords should be written immediately below the abstract and should be arranged in order of relevance.</p>
+                            <p className='text-justify'>Authors should provide 4 to 6 keywords that accurately reflect the main topics and content of the manuscript. Keywords should be written immediately below the abstract and should be arranged in order of relevance.</p>
                         </div>
                     </div>
 
@@ -110,6 +110,23 @@ const InstructionsForAuthorComponent = () => {
                         </div>
                     </div>
 
+                    {/* Tables and Length of Papers */}
+                    <div className="bg-white border border-slate-200 p-4 rounded-md shadow-sm space-y-4">
+                        <div>
+                            <h3 className="font-bold text-slate-900 border-b border-slate-100 pb-1 mb-2">Figures & Tables</h3>
+                            <p className='text-justify'>Each figure/table should be numbered and include an informative caption. The position of figure/table should be indicated in the text on a separate line with the words [Figure/Table 1]. Table must be created using editable table format. Submit high resolution images (minimum 300 dpi).</p>
+                        </div>
+                        
+                    </div>
+
+                    {/* Tables and Length of Papers */}
+                    <div className="bg-white border border-slate-200 p-4 rounded-md shadow-sm space-y-4">
+                        
+                        <div>
+                            <h3 className="font-bold text-slate-900 border-b border-slate-100 pb-1 mb-2">Length of the Papers</h3>
+                            <p className='text-justify'>The submitted manuscript should be between 5 and 15 pages (includes abstract, table, chart, reference etc.) in DOC or DOCX format. Authors are requested to strictly follow the prescribed length otherwise your manuscript will be rejected. </p>
+                        </div>
+                    </div>
                 </div>
             </section>
 

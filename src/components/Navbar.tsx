@@ -22,7 +22,6 @@ const navItems: NavItem[] = [
         label: 'Editorial Board',
         subItems: [
             { label: 'Editorial Board Member', href: '/editorial-board/members' },
-            { label: 'Editor login', href: '/editorial-board/login' }
         ]
     },
     {
