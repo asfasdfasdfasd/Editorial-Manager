@@ -112,7 +112,7 @@ const HomePage: React.FC = () => {
                 <section>
 
                     {/* Section Header */}
-                    <div className="mb-6">
+                    {/* <div className="mb-6">
                         <div className="flex items-center gap-2 mb-2">
                             <div className="w-8 h-[3px] bg-slate-800 rounded-full"></div>
                             <span className="text-xs font-bold uppercase tracking-[0.15em] text-slate-500">
@@ -125,7 +125,7 @@ const HomePage: React.FC = () => {
                         <p className="text-sm text-slate-500 mt-1 max-w-2xl">
                             Journal of Advanced Pharmaceutical and Health Sciences Education and Research (JAPHSER)
                         </p>
-                    </div>
+                    </div> */}
 
                     {/* Cards — Editor-in-Chief (full width) + Editor & Publisher (side by side) */}
                     <div className="flex flex-col gap-6">
@@ -164,8 +164,8 @@ const HomePage: React.FC = () => {
                                         </div>
                                         <div className="flex items-center gap-2.5 text-sm">
                                             <FaEnvelope className="text-slate-400" size={12} />
-                                            <a href="mailto: principal@svcp.org.in" className="font-semibold text-blue-600 hover:text-blue-800 hover:underline">
-                                                principal@svcp.org.in
+                                            <a href="mailto:chiefeditor@svcp.org.in" className="font-semibold text-blue-600 hover:text-blue-800 hover:underline">
+                                                chiefeditor@svcp.org.in
                                             </a>
                                         </div>
                                     </div>
@@ -223,10 +223,6 @@ const HomePage: React.FC = () => {
 
                             {/* Card 3: Publisher — Vertical */}
                             <div className="bg-white rounded-xl border border-slate-200 overflow-hidden hover:shadow-md transition-shadow duration-300">
-                                <div className="border-b border-slate-100 px-6 py-4 flex items-center gap-3">
-                                    <FaBuilding className="text-slate-500" size={14} />
-                                    <h3 className="text-xs font-bold text-slate-900 uppercase tracking-widest">Publisher</h3>
-                                </div>
                                 <div className="p-6 space-y-4">
                                     <div>
                                         <h4 className="text-lg font-bold text-slate-900">Publishing Office</h4>
@@ -264,7 +260,7 @@ const HomePage: React.FC = () => {
                                 <p>Site Contents owned, maintained and updated by Swami Vivekanand College of Pharmacy (SVCP), Chandigarh-Patiala National Highway, Village-Ramnagar Near Banur, Tehsil-Rajpura District-Patiala, Punjab-140601. </p>
                                 <p className='mt-3'>For any queries, please contact at <a href='ejournal@svcp.org.in' className='text-blue-800 underline'>ejournal@svcp.org.in</a></p>
                             </div>
-                            
+
                         </div>
                     </div>
                 </section>

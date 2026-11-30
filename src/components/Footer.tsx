@@ -22,7 +22,6 @@ const Footer: React.FC = () => {
                          e-ISSN: XXXX-XXXX
                     </p>
                     <p className="text-slate-300 text-xs md:text-sm font-medium">
-                        Published by{' '}
                         <span className="text-white font-semibold underline decoration-blue-500 underline-offset-4">
                             @Copyright Swami Vivekanand College of Pharmacy. All Rights Reserved
                         </span>

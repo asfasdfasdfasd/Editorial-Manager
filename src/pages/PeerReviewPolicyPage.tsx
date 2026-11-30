@@ -63,11 +63,7 @@ const PeerReviewPolicy: React.FC = () => {
                     <p className="text-justify text-sm text-slate-500 mt-3 leading-relaxed">
                         Peer review is a critical component of the article publication process. It plays a very important role in maintaining the integrity, reliability and quality of published research articles.  The journal is committed to ensuring timely review and publication of submitted manuscripts. Peer review process ensures an independent assessment and accuracy of the results described in manuscript.
                     </p>
-                    <p className="text-justify text-sm text-slate-500 mt-3 leading-relaxed">
-                        To support high publication standards, all submitted manuscripts undergo a rigorous and confidential peer review process. Simultaneous submission of the same manuscripts for publication to other journals is strictly prohibited. All submitted manuscripts will be treated as highly confidential documents. Editors and reviewers shall maintain strict confidentiality.
-
-
-                    </p>
+                    
                 </div>
 
                 {/* General Policy Note */}
@@ -137,6 +133,7 @@ const PeerReviewPolicy: React.FC = () => {
                             stepNumber={2}
                             icon={<FaUserCheck className="size-3.5" />}
                             title="Peer Review Process"
+                            defaultOpen={true}
                         >
                             <p className="text-[13px] text-slate-600 leading-relaxed">
                                 Manuscripts successfully completing the initial screening will be assigned to at least two independent subject experts in the corresponding area for review. The journal follows a double-blind peer review process wherein the identities of authors and reviewers are concealed from each other. Only the Editors will have access information for both parties.
@@ -149,26 +146,27 @@ const PeerReviewPolicy: React.FC = () => {
                             stepNumber={3}
                             icon={<FaFileSignature className="size-3.5" />}
                             title="Editorial Decision and Revision"
+                            defaultOpen={true}
                         >
-                            <p className="text-[13px] text-slate-600 leading-relaxed">
+                            <p className=" text-[13px] text-justify text-slate-600 leading-relaxed">
                                 All manuscripts must receive at least two independent review reports. Based on the reviewers' recommendations, the Editor-in-Chief communicates one of the following four pathways:
                             </p>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs leading-relaxed">
                                 <div className="p-3 bg-slate-50 border border-slate-100 rounded-md">
                                     <span className="font-semibold text-slate-800 block mb-0.5">1. Accept with Minor Revisions</span>
-                                    <p className="text-slate-500">The submitted manuscript is accepted with minor changes. Authors are typically given five days to submit the revised version.</p>
+                                    <p className="text-slate-500 text-justify">The submitted manuscript is accepted with minor changes. Authors are typically given five days to submit the revised version.</p>
                                 </div>
                                 <div className="p-3 bg-slate-50 border border-slate-100 rounded-md">
                                     <span className="font-semibold text-slate-800 block mb-0.5">2. Major Revisions Required</span>
-                                    <p className="text-slate-500">Acceptance is conditional upon substantial revision. Authors must provide a detailed point-wise response. Normally, only one round of major revision is permitted, subject to re-evaluation.</p>
+                                    <p className="text-justify text-slate-500">Acceptance is conditional upon substantial revision. Authors must provide a detailed point-wise response. Normally, only one round of major revision is permitted, subject to re-evaluation.</p>
                                 </div>
                                 <div className="p-3 bg-slate-50 border border-slate-100 rounded-md">
                                     <span className="font-semibold text-slate-800 block mb-0.5">3. Reject with Encouragement to Resubmit</span>
-                                    <p className="text-slate-500">The manuscript requires significant additional work or experiments. Authors are suggested to revise and submit as a new manuscript after addressing suggestions.</p>
+                                    <p className="text-justify text-slate-500">The manuscript requires significant additional work or experiments. Authors are suggested to revise and submit as a new manuscript after addressing suggestions.</p>
                                 </div>
                                 <div className="p-3 bg-slate-50 border border-slate-100 rounded-md">
                                     <span className="font-semibold text-slate-800 block mb-0.5">4. Reject</span>
-                                    <p className="text-slate-500">The manuscript is rejected if it has serious shortcomings or lacks sufficient originality and contribution. Resubmission is not permitted.</p>
+                                    <p className="text-justify text-slate-500">The manuscript is rejected if it has serious shortcomings or lacks sufficient originality and contribution. Resubmission is not permitted.</p>
                                 </div>
                             </div>
                         </StepAccordion>

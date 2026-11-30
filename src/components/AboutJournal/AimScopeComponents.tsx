@@ -17,7 +17,7 @@ const AimScopeComponents: React.FC = () => {
             <div className="bg-white border border-slate-200 rounded-lg p-6 md:p-8 space-y-6 shadow-sm">
 
                 {/* Core Mission Statement */}
-                <p className="text-sm md:text-base leading-relaxed text-slate-900 font-medium">
+                <p className="text-sm md:text-base leading-relaxed text-slate-900 font-medium text-justify">
                     The Journal of Advanced Pharmaceutical and Health Sciences Education &Research (JAPHSER) is an open access, multidisciplinary, peer reviewed journal for the publication of scientific research and review papers in the fields of pharmaceutical sciences, health sciences and healthcare research.
                 </p>
 
@@ -37,7 +37,7 @@ const AimScopeComponents: React.FC = () => {
                     </li>
                     <li className="flex items-start gap-3">
                         <span className="mt-2 h-1.5 w-1.5 rounded-full bg-slate-400 shrink-0" />
-                        <span className="leading-relaxed">
+                        <span className="text-justify leading-relaxed">
                             JAPHSER promote scientific innovation, academic collaboration and the spreading of knowledge that supports improved healthcare practices, patient safety, professional education and public health development.
                         </span>
                     </li>

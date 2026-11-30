@@ -19,26 +19,26 @@ const CallForPaperComponents: React.FC = () => {
                 <ul className="space-y-4 text-xs md:text-sm leading-relaxed text-slate-600">
                     <li className="flex items-start gap-3">
                         <FaCheckCircle className="text-slate-400 size-4 shrink-0 mt-0.5" />
-                        <span>
+                        <span className='text-justify'>
                             Original, unpublished and un-plagiarized research and review articles are invited for the publication in the Journal of Advanced Pharmaceutical and Health Sciences Education & Research (JAPHSER). Articles will be considered for publication only if they fall within the domain of the aim and the scope of the Journal.
                         </span>
                     </li>
                     <li className="flex items-start gap-3">
                         <FaCheckCircle className="text-slate-400 size-4 shrink-0 mt-0.5" />
-                        <span>
+                        <span className='text-justify'>
                             The submission of manuscript is open throughout the year. The articles will be published in JAPHSER two times in a year (Issues: January-June & July- December).
                         </span>
                     </li>
                     <li className="flex items-start gap-3">
                         <FaCheckCircle className="text-slate-400 size-4 shrink-0 mt-0.5" />
-                        <span>
+                        <span className='text-justify'>
                             The domain of the Journal is national and submissions are subject to peer review process.
                         </span>
                     </li>
 
                     <li className="flex items-start gap-3">
                         <FaCheckCircle className="text-slate-400 size-4 shrink-0 mt-0.5" />
-                        <span>
+                        <span className='text-justify'>
                             After acceptance of the articles for publication in JAPHSER, an Article Processing Charge (APC) fee will be charged to authors, which covers typesetting, peer review, hosting and ensuring articles is made freely available to the public.
                         </span>
                     </li>

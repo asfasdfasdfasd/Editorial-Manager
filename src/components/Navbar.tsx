@@ -19,10 +19,7 @@ const navItems: NavItem[] = [
         ]
     },
     {
-        label: 'Editorial Board',
-        subItems: [
-            { label: 'Editorial Board Member', href: '/editorial-board/members' },
-        ]
+        label: 'Editorial Board', href: '/editorial-board/members'
     },
     {
         label: 'Articles',
@@ -103,7 +100,7 @@ const Navbar: React.FC = () => {
                         <p className="text-sm text-blue-100 font-medium tracking-wide">
                             e-ISSN: XXXX-XXXX
                         </p>
-                        <p className="text-sm text-blue-50/95 leading-relaxed max-w-3xl">
+                        <p className="text-sm text-blue-50/95 leading-relaxed w-fit overflow-auto">
                             Open access, multidisciplinary, peer-reviewed referred journal in the discipline of pharmaceutical and Health Sciences
                         </p>
                     </div>

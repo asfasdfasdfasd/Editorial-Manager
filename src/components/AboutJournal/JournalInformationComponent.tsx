@@ -11,7 +11,7 @@ const journalParticulars = [
   { title: 'Frequency', value: 'Biannual' },
   { title: 'e-ISSN', value: 'e-XXXX-XXXX' },
   { title: 'Publisher', value: 'Swami Vivekanand College of Pharmacy' },
-  { title: 'Chief Editor', value: 'Dr. Manish Goswami (Principal)' },
+  { title: 'Chief Editor', value: 'Dr. Amit Goyal (Principal)' },
   { title: 'Copyright', value: 'Swami Vivekanand College of Pharmacy' },
   { title: 'Starting year', value: '2026' },
   { title: 'Subject', value: 'Multidisciplinary' },
@@ -20,7 +20,7 @@ const journalParticulars = [
   { title: 'Email Id', value: 'principal@svcp.org.in', type: 'email' },
   {
     title: 'Mobile No.',
-    value: '+91-98722-62777, +91-99141-00231',
+    value: '+91-99141-00231',
   },
   { title: 'Website', value: 'www.svcp.org.in', type: 'website' },
   {
@@ -46,14 +46,14 @@ const JournalInformationComponent: React.FC = () => {
 
         {/* Mission and Scope Overview */}
         <div className="space-y-4">
-          <p className="text-xs md:text-sm leading-relaxed text-slate-600">
+          <p className="text-xs text-justify md:text-sm leading-relaxed text-slate-600">
             <strong className="text-slate-900 font-semibold">
               Journal of Advanced Pharmaceutical and Health Sciences Education & Research (JAPHSER)
             </strong>{' '}
             is an open access, multidisciplinary, peer-reviewed referred journal dedicated to the advancement of pharmaceutical and Health Sciences. The purpose of journal is to provide a national platform for researchers, academicians, healthcare professionals, pharmacists and students to publish innovative scientific findings and evidence based practices.
           </p>
 
-          <p className="text-xs md:text-sm leading-relaxed text-slate-600 pt-4 border-t border-slate-100">
+          <p className="text-xs text-justify md:text-sm leading-relaxed text-slate-600 pt-4 border-t border-slate-100">
             The journal aims to promote advancement in pharmaceutical and health sciences through the publication of original research articles, review papers, etc. The journal encourages multidisciplinary research that bridges the gap between pharmaceutical sciences, clinical practice, healthcare education and public health.
           </p>
         </div>

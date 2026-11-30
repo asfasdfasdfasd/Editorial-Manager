@@ -37,7 +37,7 @@ const editorialSections: EditorialSection[] = [
                 address:
                     'Chandigarh-Patiala National Highway, Village-Ramnagar Near Banur, Rajpura, Patiala.',
                 email: 'principal@svcp.org.in',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Amit%20Goyal.png',
             },
         ],
     },
@@ -52,7 +52,7 @@ const editorialSections: EditorialSection[] = [
                 address:
                     'Chandigarh-Patiala National Highway, Village-Ramnagar Near Banur, Rajpura, Patiala.',
                 email: 'principal_svip@sviet.ac.in',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Anshu%20Gupta.png',
             },
             {
                 name: 'Dr. Meenakshi Rana',
@@ -61,7 +61,7 @@ const editorialSections: EditorialSection[] = [
                 address:
                     'Chandigarh-Patiala National Highway, Village-Ramnagar Near Banur, Rajpura, Patiala.',
                 email: 'meenakshi.rana@svcp.org.in',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Meenakshi.png',
             },
         ],
     },
@@ -79,7 +79,7 @@ const editorialSections: EditorialSection[] = [
                 email: 'principal.healthscience@quantumuniversity.edu.in',
                 profileLink:
                     'https://quantumuniversity.edu.in/faculties/department-of-pharmacy/dr-santosh-kumar-verma',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr%20Santosh%20Kumar%20Verma.png',
             },
             {
                 name: 'Dr. Niladry Sekhar Ghosh',
@@ -90,7 +90,7 @@ const editorialSections: EditorialSection[] = [
                 email: 'niladrys.ghosh@adtu.in',
                 profileLink:
                     'https://adtu.in/teaching-faculties/TVRBeE5RPT0=/.html',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr%20Niladry%20Sekhar%20Ghosh.png',
             },
             {
                 name: 'Dr. Kalpana P. Rahate',
@@ -102,7 +102,7 @@ const editorialSections: EditorialSection[] = [
                 email: 'Kalpana.rahate@galgotiasuniversity.edu.in',
                 profileLink:
                     'https://www.galgotiasuniversity.edu.in/p/dr-kalpana-rahate',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr%20Kalpana%20P.%20Rahate.png',
             },
             {
                 name: 'Dr. Niranjan Kaushik',
@@ -114,7 +114,7 @@ const editorialSections: EditorialSection[] = [
                 email: 'niranjan.kaushik@galgotiasuniversity.edu.in',
                 profileLink:
                     'https://www.galgotiasuniversity.edu.in/p/dr-niranjan-kaushik',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Niranjan%20Kaushi.png',
             },
             {
                 name: 'Dr. Vikrant Abbot',
@@ -125,7 +125,7 @@ const editorialSections: EditorialSection[] = [
                 email: 'vikrantabbot@gehu.ac.in',
                 profileLink:
                     'https://gehu.ac.in/dehradun/pharmacy/faculty/dr-vikrant-abbot-faculty-pharmacy/',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr%20Vikrant%20Abbot.png',
             },
             {
                 name: 'Dr. Alok Bhatt',
@@ -136,7 +136,7 @@ const editorialSections: EditorialSection[] = [
                 email: 'alokbhatt@gehu.ac.in',
                 profileLink:
                     'https://gehu.ac.in/dehradun/pharmacy/faculty/alok-bhatt/',
-                photo: '',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr%20Alok%20Bhatt.png',
             },
         ],
     },
@@ -251,7 +251,7 @@ const EditorialBoardMembersComponent: React.FC = () => {
             <div className="border-b border-slate-200 pb-5 mb-8">
                 <h1 className="text-2xl md:text-3xl font-bold text-slate-900 tracking-tight flex items-center gap-3">
                     <FaUsers className="text-slate-700 size-7" />
-                    Editorial Board Members
+                    Editorial Advisory Board
                 </h1>
 
                 <p className="text-xs md:text-sm text-slate-500 mt-2">
