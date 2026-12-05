@@ -37,7 +37,9 @@ const editorialSections: EditorialSection[] = [
                 address:
                     'Chandigarh-Patiala National Highway, Village-Ramnagar Near Banur, Rajpura, Patiala.',
                 email: 'principal@svcp.org.in',
-                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Amit%20Goyal.png',
+                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Amit%20Goyal.jpeg',
+                profileLink: " https://www.svcp.org.in/adminstrator/principal"
+
             },
         ],
     },
@@ -45,23 +47,26 @@ const editorialSections: EditorialSection[] = [
     {
         title: 'Editors',
         members: [
-            {
-                name: 'Dr. Anshu Gupta',
-                designation: 'Principal',
-                institution: 'Swami Vivekanand Institute of Pharmacy (SVIP)',
-                address:
-                    'Chandigarh-Patiala National Highway, Village-Ramnagar Near Banur, Rajpura, Patiala.',
-                email: 'principal_svip@sviet.ac.in',
-                photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Anshu%20Gupta.png',
-            },
+            // {
+            //     name: 'Dr. Anshu Gupta',
+            //     designation: 'Principal',
+            //     institution: 'Swami Vivekanand Institute of Pharmacy (SVIP)',
+            //     address:
+            //         'Chandigarh-Patiala National Highway, Village-Ramnagar Near Banur, Rajpura, Patiala.',
+            //     email: 'principal_svip@sviet.ac.in',
+            //     photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Anshu%20Gupta.png',
+            // },
             {
                 name: 'Dr. Meenakshi Rana',
                 designation: 'Associate Professor',
+                department: 'Department of Pharmaceutical Chemistry',
+
                 institution: 'Swami Vivekanand College of Pharmacy (SVCP)',
                 address:
                     'Chandigarh-Patiala National Highway, Village-Ramnagar Near Banur, Rajpura, Patiala.',
                 email: 'meenakshi.rana@svcp.org.in',
                 photo: 'https://nz.in.s3.joy.services/svcp-files/Dr.%20Meenakshi.png',
+                profileLink: "https://www.svcp.org.in/academics/iqac"
             },
         ],
     },
@@ -71,7 +76,9 @@ const editorialSections: EditorialSection[] = [
         members: [
             {
                 name: 'Dr. Santosh Kumar Verma',
-                designation: 'Professor & Principal',
+                designation: 'Professor',
+                department: 'Department of Pharmacology',
+
                 institution:
                     'Quantum School of Health Sciences, Quantum University',
                 address:
@@ -84,7 +91,7 @@ const editorialSections: EditorialSection[] = [
             {
                 name: 'Dr. Niladry Sekhar Ghosh',
                 designation: 'Professor',
-                department: 'Faculty of Pharmaceutical Science',
+                department: 'Department of Pharmaceutical Science',
                 institution: 'Assam down town University',
                 address: 'Guwahati, Assam-781026, India.',
                 email: 'niladrys.ghosh@adtu.in',
@@ -119,6 +126,7 @@ const editorialSections: EditorialSection[] = [
             {
                 name: 'Dr. Vikrant Abbot',
                 designation: 'Associate Professor',
+                department: 'Department of Pharmaceutical Chemistry',
                 institution: 'Graphic Era Hill University',
                 address:
                     'Clement Town, Dehradun, Uttarakhand-248002, India.',
@@ -130,6 +138,7 @@ const editorialSections: EditorialSection[] = [
             {
                 name: 'Dr. Alok Bhatt',
                 designation: 'Assistant Professor',
+                department: 'Department of Pharmacognosy',
                 institution: 'Graphic Era Hill University',
                 address:
                     'Clement Town, Dehradun, Uttarakhand-248002, India.',
@@ -277,8 +286,8 @@ const EditorialBoardMembersComponent: React.FC = () => {
                         {/* Member Cards */}
                         <div
                             className={`grid grid-cols-1 ${section.members.length > 1
-                                    ? 'md:grid-cols-2'
-                                    : 'md:grid-cols-1 max-w-2xl'
+                                ? 'md:grid-cols-2'
+                                : 'md:grid-cols-1 max-w-2xl'
                                 } gap-4`}
                         >
                             {section.members.map((member, memberIdx) => (
