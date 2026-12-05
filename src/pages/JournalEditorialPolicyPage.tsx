@@ -37,7 +37,7 @@ const JournalEditorialPolicy: React.FC = () => {
                 {/* Ethical Standards & Research Integrity */}
                 <section className="mb-10">
                     <h2 className="text-lg font-bold text-slate-900 mb-3 tracking-tight">
-                        Research Integrity
+                        Plagiarism 
                     </h2>
                     <div className="space-y-3 text-[13px] text-justify text-slate-600 leading-relaxed">
                         <p>

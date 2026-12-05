@@ -67,7 +67,7 @@ const editorialSections: EditorialSection[] = [
     },
 
     {
-        title: 'Editorial Board Members',
+        title: 'Editorial Advisory Board',
         members: [
             {
                 name: 'Dr. Santosh Kumar Verma',
@@ -251,7 +251,7 @@ const EditorialBoardMembersComponent: React.FC = () => {
             <div className="border-b border-slate-200 pb-5 mb-8">
                 <h1 className="text-2xl md:text-3xl font-bold text-slate-900 tracking-tight flex items-center gap-3">
                     <FaUsers className="text-slate-700 size-7" />
-                    Editorial Advisory Board
+                    Editorial Board Members
                 </h1>
 
                 <p className="text-xs md:text-sm text-slate-500 mt-2">

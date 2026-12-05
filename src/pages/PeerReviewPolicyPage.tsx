@@ -56,20 +56,18 @@ const PeerReviewPolicy: React.FC = () => {
             <div className="max-w-3xl mx-auto my-10 px-4 font-sans text-slate-700 antialiased leading-relaxed">
 
                 {/* Header */}
-                <div className="border-b border-slate-200 pb-4 mb-8">
+                <div className="pb-4 mb-8">
                     <h1 className="text-2xl md:text-3xl font-bold text-slate-900 tracking-tight flex items-center gap-3">
                         <FaShieldHalved className="text-slate-600 size-6" /> Peer Review Policy
                     </h1>
                     <p className="text-justify text-sm text-slate-500 mt-3 leading-relaxed">
                         Peer review is a critical component of the article publication process. It plays a very important role in maintaining the integrity, reliability and quality of published research articles.  The journal is committed to ensuring timely review and publication of submitted manuscripts. Peer review process ensures an independent assessment and accuracy of the results described in manuscript.
                     </p>
-                    
+                    <p className="text-justify text-sm text-slate-500 mt-3 leading-relaxed">
+                        To support high publication standards, all submitted manuscripts undergo a rigorous and confidential peer review process. Simultaneous submission of the same manuscripts for publication to other journals is strictly prohibited. All submitted manuscripts will be treated as highly confidential documents. Editors and reviewers shall maintain strict confidentiality.
+                    </p>
                 </div>
 
-                {/* General Policy Note */}
-                <div className="bg-slate-50 border border-slate-200 rounded-lg px-4 py-3 mb-10 text-[13px] leading-relaxed text-slate-600">
-                    To support high publication standards, all submitted manuscripts undergo a rigorous and confidential peer review process. Simultaneous submission of the same manuscripts for publication to other journals is strictly prohibited. All submitted manuscripts will be treated as highly confidential documents. Editors and reviewers shall maintain strict confidentiality.
-                </div>
 
                 {/* Key Features */}
                 <section className="mb-12">
@@ -135,7 +133,7 @@ const PeerReviewPolicy: React.FC = () => {
                             title="Peer Review Process"
                             defaultOpen={true}
                         >
-                            <p className="text-[13px] text-slate-600 leading-relaxed">
+                            <p className="text-[13px] text-slate-600 leading-relaxed text-justify">
                                 Manuscripts successfully completing the initial screening will be assigned to at least two independent subject experts in the corresponding area for review. The journal follows a double-blind peer review process wherein the identities of authors and reviewers are concealed from each other. Only the Editors will have access information for both parties.
                             </p>
                             

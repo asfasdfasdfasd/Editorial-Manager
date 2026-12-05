@@ -46,7 +46,7 @@ const HomePage: React.FC = () => {
                         <div className="flex-1 space-y-5">
                             {/* Heading */}
                             <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight leading-snug">
-                                Journal of Advanced Pharmaceutical and Health Sciences Education and Research
+                                Journal of Advanced Pharmaceutical and Health Sciences Education & Research
                             </h1>
 
                             {/* Badges Bar (Chitkara Style) */}

@@ -65,6 +65,7 @@ const InstructionsForAuthorComponent = () => {
                         <h3 className="font-bold text-slate-900 border-b border-slate-100 pb-1 mb-2">Title Page</h3>
                         <ul className="space-y-1.5 pl-3 list-disc">
                             <li>The title page should be included full title of the manuscript in bold and font size 14.</li>
+                            <li>Authors name should be presented in font size 12 using initials followed by surnames.</li>
                             <li>The institutional affiliations and addresses with pin code of all authors should be provided just below the authors name.</li>
                             <li>The corresponding author should be clearly identified with an asterisk (*).</li>
                             <li>The title of manuscript should be concise, informative and accurately reflect the content of the study.</li>

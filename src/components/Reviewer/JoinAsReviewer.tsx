@@ -116,10 +116,10 @@ const JoinAsReviewer: React.FC = () => {
                 <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1 flex items-center gap-2">
                     <FaUserGraduate className="text-slate-700" /> Join as Reviewer
                 </h3>
-                <p>
+                <p className='text-justify'>
                     Journal Editorial Board is inviting qualified researchers from Pharmaceutical Or Allied Health research areas to apply as honorary peer reviewers to evaluate the manuscript.
                 </p>
-                <p>
+                <p className='text-justify'>
                     Applicants must have adequate experience in the related field after completion and should be willing to complete the review in a timely manner.
                 </p>
                 <p className="font-semibold text-slate-800 bg-white border border-slate-200/60 p-2.5 rounded inline-block">
