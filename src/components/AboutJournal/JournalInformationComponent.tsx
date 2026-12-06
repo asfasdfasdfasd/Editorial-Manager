@@ -9,7 +9,7 @@ const journalParticulars = [
       'Journal of Advanced Pharmaceutical and Health Sciences Education & Research (JAPHSER)',
   },
   { title: 'Frequency', value: 'Biannual' },
-  { title: 'e-ISSN', value: 'e-XXXX-XXXX' },
+  { title: 'e-ISSN', value: 'Awaiting Allotment' },
   { title: 'Publisher', value: 'Swami Vivekanand College of Pharmacy' },
   { title: 'Chief Editor', value: 'Dr. Amit Goyal (Principal)' },
   { title: 'Copyright', value: 'Swami Vivekanand College of Pharmacy' },

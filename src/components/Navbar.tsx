@@ -97,9 +97,6 @@ const Navbar: React.FC = () => {
                         <h1 className="text-xl md:text-2xl font-bold text-white tracking-tight leading-snug">
                             Journal of Advanced Pharmaceutical and Health Sciences Education & Research
                         </h1>
-                        <p className="text-sm text-blue-100 font-medium tracking-wide">
-                            e-ISSN: XXXX-XXXX
-                        </p>
                         <p className="text-sm text-blue-50/95 leading-relaxed w-fit overflow-auto">
                             Open access, multidisciplinary, peer-reviewed referred journal in the discipline of pharmaceutical and Health Sciences
                         </p>

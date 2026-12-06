@@ -201,6 +201,16 @@ const ManuscriptSubmission: React.FC = () => {
                         <FaFileMedical className="text-blue-600" />
                         Manuscript Submission
                     </h2>
+                    <p className="mt-3 text-sm leading-relaxed text-slate-600">
+                        Authors are invited to submit their manuscripts either online or via email at{' '}
+                        <a
+                            href="mailto:ejournal@svcp.org.in"
+                            className="text-blue-700 underline hover:text-blue-900"
+                        >
+                            ejournal@svcp.org.in
+                        </a>
+                        .
+                    </p>
                 </div>
 
                 {/* Submission Form */}

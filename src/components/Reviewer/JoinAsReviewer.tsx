@@ -117,13 +117,17 @@ const JoinAsReviewer: React.FC = () => {
                     <FaUserGraduate className="text-slate-700" /> Join as Reviewer
                 </h3>
                 <p className='text-justify'>
-                    Journal Editorial Board is inviting qualified researchers from Pharmaceutical Or Allied Health research areas to apply as honorary peer reviewers to evaluate the manuscript.
+                    Journal Editorial Board is inviting qualified academicians, researchers and subject experts from Pharmaceutical and Allied Health Sciences to apply as honorary peer reviewer to evaluate the manuscripts.
                 </p>
                 <p className='text-justify'>
-                    Applicants must have adequate experience in the related field after completion and should be willing to complete the review in a timely manner.
-                </p>
-                <p className="font-semibold text-slate-800 bg-white border border-slate-200/60 p-2.5 rounded inline-block">
-                    After successful completion of the peer reviewing process, a certificate will be given to referees.
+                    Applicants must have adequate experience in the related field and willing to complete the review in a timely manner are invited to register online or submit their professional details via email at{' '}
+                    <a
+                        href="mailto:ejournal@svcp.org.in"
+                        className="text-blue-700 underline hover:text-blue-900"
+                    >
+                        ejournal@svcp.org.in
+                    </a>
+                    .
                 </p>
             </div>
 

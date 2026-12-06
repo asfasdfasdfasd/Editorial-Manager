@@ -58,6 +58,22 @@ const CallForPaperComponents: React.FC = () => {
                     </span>
                 </div>
 
+                <section className="pt-4 border-t border-slate-100 space-y-3">
+                    <h2 className="text-base md:text-lg font-bold text-slate-900">
+                        Manuscript Submission
+                    </h2>
+                    <p className="text-xs md:text-sm leading-relaxed text-slate-600 text-justify">
+                        Authors are invited to submit their manuscripts either online through the journal official website or via email at{' '}
+                        <a
+                            href="mailto:ejournal@svcp.org.in"
+                            className="text-blue-700 underline hover:text-blue-900"
+                        >
+                            ejournal@svcp.org.in
+                        </a>
+                        .
+                    </p>
+                </section>
+
             </div>
         </div>
     );

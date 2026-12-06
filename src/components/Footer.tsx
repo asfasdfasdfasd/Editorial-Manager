@@ -18,9 +18,6 @@ const Footer: React.FC = () => {
                     <h2 className="text-white font-extrabold text-lg md:text-2xl tracking-tight leading-snug">
                         Journal of Advanced Pharmaceutical and Health Sciences Education & Research 
                     </h2>
-                    <p className="text-blue-400 font-semibold text-xs md:text-sm tracking-wide uppercase">
-                         e-ISSN: XXXX-XXXX
-                    </p>
                     <p className="text-slate-300 text-xs md:text-sm font-medium">
                         <span className="text-white font-semibold underline decoration-blue-500 underline-offset-4">
                             @Copyright Swami Vivekanand College of Pharmacy. All Rights Reserved
